@@ -5,126 +5,191 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Politika e Privatësisë · MQera</title>
 <meta name="description" content="Si i mbledh, përdor dhe mbron MQera të dhënat. / How MQera collects, uses and protects data.">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lilita+One&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
 <header>
-  <a class="logo" href="./">Fleet<span>Flow</span></a>
-  <nav><a href="privacy.html">Privatësia</a><a href="terms.html">Kushtet</a></nav>
+  <a class="logo" href="./"><img src="icon.png" alt="" width="36" height="36"><span>MQera</span></a>
+  <nav><a href="privacy.html" aria-current="page">Privatësia</a><a href="terms.html">Kushtet</a></nav>
 </header>
 
 <div class="lang"><a href="#sq">Shqip</a><a href="#en">English</a></div>
 
 <section id="sq" lang="sq">
 <h1>Politika e Privatësisë</h1>
-<p class="muted">Përditësuar më 28 nëntor 2026</p>
+<span class="date">Përditësuar më 1 dhjetor 2026</span>
+<p class="lead">MQera është një app për iOS që u shërben kompanive të qerasë së makinave të menaxhojnë makinat, rezervimet, kontratat dhe financat. Këtu shpjegojmë qartë cilat të dhëna ruajmë, pse, dhe si i fshin.</p>
 
-<p>MQera është një aplikacion për iOS që u shërben kompanive të qerasë së makinave të menaxhojnë flotën, rezervimet, kontratat dhe shpenzimet. Kjo politikë shpjegon cilat të dhëna mbledhim, pse i mbledhim dhe si mund t'i fshish.</p>
+<ul class="summary">
+  <li><span class="ic">✓</span><div><strong>Të dhënat janë të tuat.</strong> I përdorim vetëm që app-i të funksionojë, kurrë për reklama.</div></li>
+  <li><span class="ic">✓</span><div><strong>Pa gjurmim dhe pa shitje.</strong> S'ka reklama, analitikë gjurmuese apo shitje të dhënash.</div></li>
+  <li><span class="ic">✓</span><div><strong>Çdo kompani sheh vetëm të vetat.</strong> Të dhënat ruhen në Bashkimin Evropian, të enkriptuara.</div></li>
+  <li><span class="ic">✓</span><div><strong>Fshirje me një prekje.</strong> <em>Profili → Fshi llogarinë</em> fshin gjithçka menjëherë.</div></li>
+</ul>
 
-<div class="card">
-<strong>Kush jemi.</strong> MQera zhvillohet nga Mersin Duka, Elbasan, Shqipëri.<br>
-Kontakt: <a href="mailto:mersinduka17@gmail.com">mersinduka17@gmail.com</a>
-</div>
+<nav class="toc" aria-label="Përmbajtja">
+<p>Përmbajtja</p>
+<ol>
+  <li><a href="#sq-1">Kush jemi</a></li>
+  <li><a href="#sq-2">Të dhënat që ruajmë</a></li>
+  <li><a href="#sq-3">Pse i përdorim</a></li>
+  <li><a href="#sq-4">Të dhënat e klientëve tuaj</a></li>
+  <li><a href="#sq-5">Kush i përpunon</a></li>
+  <li><a href="#sq-6">Siguria</a></li>
+  <li><a href="#sq-7">Lejet në telefon</a></li>
+  <li><a href="#sq-8">Ruajtja dhe fshirja</a></li>
+  <li><a href="#sq-9">Të drejtat e tua</a></li>
+  <li><a href="#sq-10">Fëmijët dhe ndryshimet</a></li>
+</ol>
+</nav>
 
-<h2>1. Të dhënat që mbledhim</h2>
+<h2 id="sq-1"><span class="n">1.</span>Kush jemi</h2>
+<div class="card">MQera zhvillohet nga <strong>Mersin Duka</strong>, Elbasan, Shqipëri, i cili është përgjegjës për të dhënat e llogarive.<br>
+Për çdo pyetje: <a href="mailto:mersinduka17@gmail.com">mersinduka17@gmail.com</a></div>
+
+<h2 id="sq-2"><span class="n">2.</span>Të dhënat që ruajmë</h2>
 <ul>
-<li><strong>Llogaria:</strong> email-i, emri, fjalëkalimi (i ruajtur vetëm i enkriptuar) ose identifikuesi i Apple kur hyn me "Sign in with Apple". Nëse zgjedh "Hide My Email", marrim vetëm adresën e fshehur që të jep Apple.</li>
+<li><strong>Llogaria:</strong> email-i dhe emri. Fjalëkalimi ruhet vetëm i koduar (hash) dhe s'e shohim dot. Me "Sign in with Apple" marrim identifikuesin e Apple dhe email-in; nëse zgjedh "Hide My Email", marrim vetëm adresën e fshehur.</li>
 <li><strong>Kompania:</strong> emri, adresa, telefoni, email-i, NIPT-i, kushtet e kontratës dhe nënshkrimi i pronarit.</li>
-<li><strong>Flota dhe puna:</strong> makinat (targa, marka, modeli, fotot), rezervimet, kontratat (fotot dhe PDF-të), shpenzimet.</li>
-<li><strong>Të dhënat e klientëve tuaj</strong> që ti i shkruan në app: emri, telefoni, numri i dokumentit të identitetit dhe i patentës, datëlindja, adresa dhe nënshkrimi në kontratë.</li>
-<li><strong>Abonimi:</strong> statusi i abonimit dhe identifikuesi i transaksionit nga Apple. Të dhënat e kartës nuk i shohim kurrë; pagesat i përpunon Apple.</li>
+<li><strong>Puna:</strong> makinat (targa, marka, modeli, çmimet, datat e dokumenteve, fotot), rezervimet, kontratat (fotot dhe PDF-të), shpenzimet dhe të ardhurat.</li>
+<li><strong>Të dhënat e klientëve tuaj</strong> që i shkruan ti: emri, telefoni, numri i dokumentit të identitetit dhe i patentës, datëlindja, adresa, fotot e dokumenteve dhe nënshkrimi.</li>
+<li><strong>Abonimi:</strong> plani, statusi dhe data e rinovimit. Të dhënat e kartës s'i shohim kurrë: pagesat i bën Apple.</li>
 </ul>
-<p>Nuk përdorim reklama, nuk përdorim mjete gjurmimi dhe nuk i shesim të dhënat askujt.</p>
 
-<h2>2. Pse i përdorim</h2>
-<p>Vetëm për të ofruar shërbimin: të ruajmë dhe të shfaqim të dhënat e kompanisë tënde, të krijojmë kontrata dhe raporte, të menaxhojmë llogarinë dhe abonimin, dhe të të dërgojmë email-e të domosdoshme (p.sh. kodi i konfirmimit ose i rivendosjes së fjalëkalimit).</p>
+<h2 id="sq-3"><span class="n">3.</span>Pse i përdorim</h2>
+<p>Vetëm për të ofruar shërbimin: të ruajmë dhe shfaqim të dhënat e kompanisë, të krijojmë kontrata dhe raporte, të menaxhojmë llogarinë dhe abonimin, dhe të dërgojmë email-e të domosdoshme, si kodi i konfirmimit ose i fjalëkalimit. Baza ligjore është kontrata me ty (kushtet e përdorimit). S'dërgojmë email-e marketingu.</p>
 
-<h2>3. Të dhënat e klientëve tuaj</h2>
-<p>Për të dhënat e klientëve që shkruan në MQera, kompania jote është kontrolluesi i të dhënave dhe MQera i përpunon vetëm në emër të saj. Ti je përgjegjës të kesh bazë ligjore për t'i mbledhur dhe t'i informosh klientët sipas ligjit.</p>
+<h2 id="sq-4"><span class="n">4.</span>Të dhënat e klientëve tuaj</h2>
+<p>Për të dhënat e klientëve që shkruan në MQera, <strong>kompania jote është kontrolluesi</strong> dhe MQera i përpunon vetëm në emër të saj, sipas udhëzimeve të tua. S'i përdorim për asgjë tjetër. Ti je përgjegjës të kesh bazë ligjore për t'i mbledhur dhe t'i informosh klientët sipas ligjit.</p>
 
-<h2>4. Ku ruhen dhe kush i përpunon</h2>
+<h2 id="sq-5"><span class="n">5.</span>Kush i përpunon</h2>
+<p>Përdorim vetëm këta ofrues, secili për një detyrë të caktuar:</p>
+<div class="wrap"><table>
+<tr><th>Ofruesi</th><th>Për çfarë</th><th>Ku</th></tr>
+<tr><td>Supabase</td><td>Databaza, skedarët dhe hyrja në llogari</td><td>BE (Frankfurt)</td></tr>
+<tr><td>Resend</td><td>Dërgimi i email-eve me kod</td><td>BE (Irlandë)</td></tr>
+<tr><td>Apple</td><td>Sign in with Apple, pagesat dhe abonimet</td><td>Global</td></tr>
+<tr><td>RevenueCat</td><td>Verifikimi i abonimit. Merr vetëm një ID anonime të kompanisë dhe blerjet, jo emra apo të dhëna pune.</td><td>SHBA</td></tr>
+<tr><td>Expo</td><td>Përditësimet e app-it. Merr vetëm të dhëna teknike (versioni, lloji i pajisjes).</td><td>SHBA</td></tr>
+</table></div>
+<p>Për transferimet jashtë BE-së, këta ofrues përdorin klauzolat standarde kontraktuale të Komisionit Evropian.</p>
+
+<h2 id="sq-6"><span class="n">6.</span>Siguria</h2>
 <ul>
-<li><strong>Supabase</strong>: databaza, skedarët dhe hyrja në llogari, me serverë në Bashkimin Evropian (Frankfurt, Gjermani).</li>
-<li><strong>Apple</strong>: "Sign in with Apple", pagesat dhe abonimet përmes App Store.</li>
-<li>Kur të aktivizohen abonimet, <strong>RevenueCat</strong> do të përpunojë statusin e blerjeve për të verifikuar abonimin.</li>
+<li>Të dhënat udhëtojnë të enkriptuara (HTTPS) dhe ruhen të enkriptuara në server.</li>
+<li>Databaza i ndan kompanitë me rregulla sigurie: <strong>çdo kompani sheh vetëm të dhënat e veta</strong>.</li>
+<li>Kontratat dhe dokumentet e klientëve ruhen private dhe hapen vetëm me lidhje të përkohshme.</li>
+<li>Fotot e makinave hapen me një lidhje unike që s'mund të gjendet pa u ndarë.</li>
 </ul>
-<p>Të dhënat transmetohen të enkriptuara (HTTPS). Çdo kompani sheh vetëm të dhënat e veta.</p>
 
-<h2>5. Leje në telefon</h2>
+<h2 id="sq-7"><span class="n">7.</span>Lejet në telefon</h2>
 <ul>
-<li><strong>Kamera dhe fotot:</strong> vetëm kur zgjedh vetë të shtosh foton e një makine ose të një kontrate.</li>
-<li><strong>Njoftimet:</strong> kujtesat për kthimet dhe nisjet programohen vetë në telefonin tënd, pa u dërguar në server.</li>
+<li><strong>Kamera dhe fotot:</strong> vetëm kur zgjedh vetë të shtosh foton e një makine, dokumenti ose kontrate.</li>
+<li><strong>Njoftimet:</strong> kujtesat për nisjet, kthimet dhe dokumentet programohen në telefonin tënd dhe s'dërgohen në server.</li>
 </ul>
 
-<h2>6. Sa kohë i mbajmë dhe si i fshin</h2>
-<p>I mbajmë sa kohë është aktive llogaria. Mund ta fshish llogarinë kur të duash nga app-i: <em>Profili → Fshi llogarinë</em>. Kjo fshin menjëherë kompaninë, makinat, rezervimet, kontratat, fotot dhe llogarinë, dhe revokon autorizimin e "Sign in with Apple". Kopjet rezervë teknike fshihen automatikisht brenda 30 ditëve.</p>
+<h2 id="sq-8"><span class="n">8.</span>Ruajtja dhe fshirja</h2>
+<p>I mbajmë sa kohë është aktive llogaria. Nëse abonimi mbaron, të dhënat mbeten dhe mund t'i lexosh. Nuk fshihen.</p>
+<p><strong>Fshirja:</strong> nga app-i, <em>Profili → Fshi llogarinë</em>. Kjo fshin menjëherë kompaninë, makinat, rezervimet, kontratat, fotot dhe llogarinë, dhe revokon "Sign in with Apple". Kopjet rezervë teknike fshihen vetë brenda 30 ditëve. Abonimin te Apple anuloje veçmas te <em>Cilësimet → Apple ID → Abonimet</em>.</p>
 
-<h2>7. Të drejtat e tua</h2>
-<p>Sipas legjislacionit shqiptar për mbrojtjen e të dhënave personale dhe GDPR-së, ke të drejtë të kërkosh qasje, korrigjim, fshirje ose eksportim të të dhënave të tua. Na shkruaj në email-in më sipër dhe përgjigjemi brenda 30 ditëve. Ke të drejtë të ankohesh edhe te Komisioneri për të Drejtën e Informimit dhe Mbrojtjen e të Dhënave Personale.</p>
+<h2 id="sq-9"><span class="n">9.</span>Të drejtat e tua</h2>
+<p>Sipas ligjit shqiptar për mbrojtjen e të dhënave personale dhe GDPR-së, ke të drejtë të kërkosh qasje, korrigjim, fshirje, kufizim ose eksportim të të dhënave të tua. Na shkruaj në email-in më sipër; përgjigjemi brenda 30 ditëve. Ke të drejtë të ankohesh edhe te <strong>Komisioneri për të Drejtën e Informimit dhe Mbrojtjen e të Dhënave Personale</strong>.</p>
 
-<h2>8. Fëmijët</h2>
-<p>MQera është për biznese dhe nuk u drejtohet personave nën 16 vjeç.</p>
-
-<h2>9. Ndryshimet</h2>
-<p>Nëse e ndryshojmë këtë politikë, përditësojmë datën më sipër dhe, për ndryshime të rëndësishme, të njoftojmë në app.</p>
+<h2 id="sq-10"><span class="n">10.</span>Fëmijët dhe ndryshimet</h2>
+<p>MQera është për biznese dhe s'u drejtohet personave nën 16 vjeç. Nëse e ndryshojmë këtë politikë, përditësojmë datën më sipër dhe për ndryshime të rëndësishme të njoftojmë në app.</p>
 </section>
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated: November 28, 2026</p>
+<span class="date">Last updated: December 1, 2026</span>
+<p class="lead">MQera is an iOS app that helps car rental companies manage their cars, bookings, contracts and finances. This page explains clearly what data we store, why, and how you can delete it.</p>
 
-<p>MQera is an iOS app that helps car rental companies manage their fleet, bookings, contracts and expenses. This policy explains what data we collect, why, and how you can delete it.</p>
+<ul class="summary">
+  <li><span class="ic">✓</span><div><strong>Your data is yours.</strong> We only use it to run the app, never for advertising.</div></li>
+  <li><span class="ic">✓</span><div><strong>No tracking, no selling.</strong> No ads, no tracking analytics, no data sales.</div></li>
+  <li><span class="ic">✓</span><div><strong>Each company sees only its own data.</strong> Stored encrypted in the European Union.</div></li>
+  <li><span class="ic">✓</span><div><strong>One-tap deletion.</strong> <em>Profile → Delete account</em> erases everything immediately.</div></li>
+</ul>
 
-<div class="card">
-<strong>Who we are.</strong> MQera is developed by Mersin Duka, Elbasan, Albania.<br>
-Contact: <a href="mailto:mersinduka17@gmail.com">mersinduka17@gmail.com</a>
-</div>
+<nav class="toc" aria-label="Contents">
+<p>Contents</p>
+<ol>
+  <li><a href="#en-1">Who we are</a></li>
+  <li><a href="#en-2">Data we store</a></li>
+  <li><a href="#en-3">How we use it</a></li>
+  <li><a href="#en-4">Your customers' data</a></li>
+  <li><a href="#en-5">Who processes it</a></li>
+  <li><a href="#en-6">Security</a></li>
+  <li><a href="#en-7">Device permissions</a></li>
+  <li><a href="#en-8">Retention and deletion</a></li>
+  <li><a href="#en-9">Your rights</a></li>
+  <li><a href="#en-10">Children and changes</a></li>
+</ol>
+</nav>
 
-<h2>1. Data we collect</h2>
+<h2 id="en-1"><span class="n">1.</span>Who we are</h2>
+<div class="card">MQera is developed by <strong>Mersin Duka</strong>, Elbasan, Albania, who is responsible for account data.<br>
+Questions: <a href="mailto:mersinduka17@gmail.com">mersinduka17@gmail.com</a></div>
+
+<h2 id="en-2"><span class="n">2.</span>Data we store</h2>
 <ul>
-<li><strong>Account:</strong> email, name, password (stored only in hashed form), or your Apple identifier when you use Sign in with Apple. If you choose "Hide My Email", we only receive the relay address Apple provides.</li>
+<li><strong>Account:</strong> email and name. Passwords are stored only as a hash and we cannot see them. With Sign in with Apple we receive your Apple identifier and email; if you choose "Hide My Email", we only receive the relay address.</li>
 <li><strong>Company:</strong> name, address, phone, email, tax ID (NIPT), contract terms and the owner's signature.</li>
-<li><strong>Fleet and operations:</strong> cars (plate, make, model, photos), bookings, contracts (photos and PDFs), expenses.</li>
-<li><strong>Your customers' data</strong> that you enter: name, phone, ID document and driving licence numbers, date of birth, address and contract signature.</li>
-<li><strong>Subscription:</strong> subscription status and Apple's transaction identifier. We never see card details; Apple processes payments.</li>
+<li><strong>Operations:</strong> cars (plate, make, model, rates, document dates, photos), bookings, contracts (photos and PDFs), expenses and income.</li>
+<li><strong>Your customers' data</strong> that you enter: name, phone, ID and driving licence numbers, date of birth, address, document photos and signature.</li>
+<li><strong>Subscription:</strong> plan, status and renewal date. We never see card details: Apple handles payments.</li>
 </ul>
-<p>We do not show ads, do not use tracking tools and never sell data.</p>
 
-<h2>2. How we use it</h2>
-<p>Only to provide the service: store and display your company's data, generate contracts and reports, manage your account and subscription, and send essential emails (such as confirmation or password reset codes).</p>
+<h2 id="en-3"><span class="n">3.</span>How we use it</h2>
+<p>Only to provide the service: store and display your company's data, generate contracts and reports, manage your account and subscription, and send essential emails such as confirmation and password codes. The legal basis is our contract with you (the Terms of Use). We do not send marketing emails.</p>
 
-<h2>3. Your customers' data</h2>
-<p>For customer data you enter into MQera, your company is the data controller and MQera processes it only on your behalf. You are responsible for having a legal basis to collect it and for informing your customers as required by law.</p>
+<h2 id="en-4"><span class="n">4.</span>Your customers' data</h2>
+<p>For customer data you enter into MQera, <strong>your company is the controller</strong> and MQera processes it only on your behalf and on your instructions. We do not use it for anything else. You are responsible for having a legal basis to collect it and for informing your customers as required by law.</p>
 
-<h2>4. Where data is stored and who processes it</h2>
+<h2 id="en-5"><span class="n">5.</span>Who processes it</h2>
+<p>We only use these providers, each for a specific task:</p>
+<div class="wrap"><table>
+<tr><th>Provider</th><th>Purpose</th><th>Where</th></tr>
+<tr><td>Supabase</td><td>Database, file storage and sign-in</td><td>EU (Frankfurt)</td></tr>
+<tr><td>Resend</td><td>Sending code emails</td><td>EU (Ireland)</td></tr>
+<tr><td>Apple</td><td>Sign in with Apple, payments and subscriptions</td><td>Global</td></tr>
+<tr><td>RevenueCat</td><td>Subscription verification. Receives only an anonymous company ID and purchases, no names or business data.</td><td>USA</td></tr>
+<tr><td>Expo</td><td>App updates. Receives only technical data (app version, device type).</td><td>USA</td></tr>
+</table></div>
+<p>For transfers outside the EU, these providers rely on the European Commission's Standard Contractual Clauses.</p>
+
+<h2 id="en-6"><span class="n">6.</span>Security</h2>
 <ul>
-<li><strong>Supabase</strong>: database, file storage and authentication, hosted in the European Union (Frankfurt, Germany).</li>
-<li><strong>Apple</strong>: Sign in with Apple, App Store payments and subscriptions.</li>
-<li>Once subscriptions are enabled, <strong>RevenueCat</strong> will process purchase status to verify your subscription.</li>
+<li>Data is encrypted in transit (HTTPS) and at rest on the server.</li>
+<li>The database separates companies with security rules: <strong>each company can only access its own data</strong>.</li>
+<li>Contracts and customer documents are stored privately and opened only through temporary links.</li>
+<li>Car photos are served through a unique link that cannot be found unless shared.</li>
 </ul>
-<p>Data is transmitted encrypted (HTTPS). Each company can only access its own data.</p>
 
-<h2>5. Device permissions</h2>
+<h2 id="en-7"><span class="n">7.</span>Device permissions</h2>
 <ul>
-<li><strong>Camera and photos:</strong> only when you choose to add a photo of a car or a contract.</li>
-<li><strong>Notifications:</strong> return and pickup reminders are scheduled locally on your phone and are not sent to any server.</li>
+<li><strong>Camera and photos:</strong> only when you choose to add a photo of a car, document or contract.</li>
+<li><strong>Notifications:</strong> pickup, return and document reminders are scheduled on your phone and never sent to a server.</li>
 </ul>
 
-<h2>6. Retention and deletion</h2>
-<p>We keep data while your account is active. You can delete your account at any time in the app: <em>Profile → Delete account</em>. This immediately deletes your company, cars, bookings, contracts, photos and account, and revokes Sign in with Apple. Technical backups are automatically purged within 30 days.</p>
+<h2 id="en-8"><span class="n">8.</span>Retention and deletion</h2>
+<p>We keep data while your account is active. If your subscription ends, your data stays available to read. It is not deleted.</p>
+<p><strong>Deletion:</strong> in the app, <em>Profile → Delete account</em>. This immediately deletes your company, cars, bookings, contracts, photos and account, and revokes Sign in with Apple. Technical backups are purged automatically within 30 days. Cancel your Apple subscription separately in <em>Settings → Apple ID → Subscriptions</em>.</p>
 
-<h2>7. Your rights</h2>
-<p>Under Albanian data protection law and the GDPR you may request access, correction, deletion or export of your data. Email us at the address above and we will respond within 30 days. You may also lodge a complaint with the Albanian Information and Data Protection Commissioner.</p>
+<h2 id="en-9"><span class="n">9.</span>Your rights</h2>
+<p>Under Albanian data protection law and the GDPR you may request access, correction, deletion, restriction or export of your data. Email us at the address above; we reply within 30 days. You may also lodge a complaint with the <strong>Albanian Information and Data Protection Commissioner</strong>.</p>
 
-<h2>8. Children</h2>
-<p>MQera is a business app and is not directed to anyone under 16.</p>
-
-<h2>9. Changes</h2>
-<p>If we change this policy, we will update the date above and, for significant changes, notify you in the app.</p>
+<h2 id="en-10"><span class="n">10.</span>Children and changes</h2>
+<p>MQera is a business app and is not directed to anyone under 16. If we change this policy, we will update the date above and notify you in the app of significant changes.</p>
 </section>
 
-<footer>© 2026 MQera · <a href="terms.html">Kushtet / Terms</a></footer>
+<footer><span>© 2026 MQera · Elbasan, Shqipëri</span><a href="terms.html">Kushtet / Terms</a><a href="mailto:mersinduka17@gmail.com">Kontakt / Contact</a></footer>
 </main>
 </body>
 </html>

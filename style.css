@@ -1,21 +1,118 @@
-:root{--ink:#14161c;--muted:#5b6270;--line:#e4e7ee;--bg:#fff;--brand:#2F5BEA;--card:#f6f7fb}
-@media (prefers-color-scheme:dark){:root{--ink:#eef0f5;--muted:#a3a9b6;--line:#2a2e38;--bg:#0f1115;--brand:#7d9bff;--card:#171a21}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-main{max-width:760px;margin:0 auto;padding:40px 16px 80px}
-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:28px}
-.logo{font-weight:800;font-size:20px;color:var(--ink);text-decoration:none}
-.logo span{color:var(--brand)}
-nav a{color:var(--muted);text-decoration:none;margin-left:14px;font-size:14px}
-nav a:hover{color:var(--brand)}
-h1{font-size:30px;line-height:1.2;margin:0 0 6px}
-h2{font-size:19px;margin:30px 0 6px}
-p,li{color:var(--ink)}
-.muted{color:var(--muted);font-size:14px}
-a{color:var(--brand)}
-.lang{display:inline-flex;gap:6px;margin:16px 0 8px}
-.lang a{padding:4px 12px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-size:14px;color:var(--muted)}
-section+section{margin-top:56px;padding-top:40px;border-top:1px solid var(--line)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:12px 0}
-ul{padding-left:20px}
-footer{margin-top:56px;color:var(--muted);font-size:13px}
+/* MQera: faqet publike (privatësia, kushtet). Ngjyrat dhe fontet si te app-i. */
+:root {
+  --ink: #0b1b4d;
+  --text: #3d4659;
+  --muted: #7a8396;
+  --line: #e3e7ef;
+  --bg: #ffffff;
+  --soft: #f4f6fa;
+  --brand: #2f5bea;
+  --brand-soft: #eaf0ff;
+  --ok: #0f6e56;
+  --ok-soft: #e1f5ee;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --ink: #eef1f8;
+    --text: #c3c9d6;
+    --muted: #8d95a6;
+    --line: #262b36;
+    --bg: #0d1017;
+    --soft: #151922;
+    --brand: #7d9bff;
+    --brand-soft: #18213a;
+    --ok: #5dd3ac;
+    --ok-soft: #12251f;
+    color-scheme: dark;
+  }
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.65 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+main { max-width: 720px; margin: 0 auto; padding: 28px 20px 72px; }
+a { color: var(--brand); text-underline-offset: 3px; }
+strong { color: var(--ink); font-weight: 600; }
+
+/* Kreu */
+header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 40px; }
+.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+.logo img { width: 36px; height: 36px; border-radius: 9px; }
+.logo span { font-weight: 700; font-size: 20px; letter-spacing: -0.4px; }
+nav { display: flex; gap: 4px; }
+nav a { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 500; padding: 6px 10px; border-radius: 99px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--ink); background: var(--soft); }
+
+/* Gjuha: shqip si parazgjedhje, anglisht me #en */
+.lang { display: inline-flex; padding: 3px; background: var(--soft); border-radius: 99px; margin-bottom: 28px; }
+.lang a { padding: 6px 14px; border-radius: 99px; text-decoration: none; font-size: 14px; font-weight: 500; color: var(--muted); }
+/* Anglishtja mbetet e hapur edhe kur klikohet një titull brenda saj (#en-3 etj.). */
+.lang a[href="#sq"],
+main:has(#en:target, #en :target) .lang a[href="#en"] { background: var(--bg); color: var(--ink); box-shadow: 0 1px 3px rgba(11, 27, 77, 0.12); }
+main:has(#en:target, #en :target) .lang a[href="#sq"] { background: none; color: var(--muted); box-shadow: none; }
+#en { display: none; }
+#en:target, #en:has(:target) { display: block; }
+main:has(#en:target, #en :target) #sq { display: none; }
+
+/* Titujt */
+h1 {
+  font-family: "Lilita One", Inter, sans-serif;
+  font-weight: 400;
+  font-size: clamp(34px, 8vw, 46px);
+  line-height: 1.05;
+  letter-spacing: 0.2px;
+  color: var(--ink);
+  margin: 0 0 10px;
+  text-transform: uppercase;
+}
+h2 { font-size: 19px; line-height: 1.35; letter-spacing: -0.2px; color: var(--ink); margin: 40px 0 8px; }
+h2 .n { color: var(--brand); margin-right: 6px; }
+.lead { font-size: 17px; margin: 0 0 24px; }
+.date { display: inline-block; font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+
+/* Përmbledhja */
+.summary { display: grid; gap: 10px; margin: 0 0 28px; padding: 0; list-style: none; }
+.summary li { display: flex; gap: 12px; align-items: flex-start; margin: 0; padding: 14px 16px; background: var(--soft); border-radius: 16px; }
+.summary .ic {
+  flex: none; width: 26px; height: 26px; border-radius: 50%;
+  display: grid; place-items: center; font-size: 14px; font-weight: 700;
+  background: var(--ok-soft); color: var(--ok);
+}
+.summary li div { font-size: 15px; line-height: 1.5; }
+
+/* Përmbajtja */
+.toc { border: 1px solid var(--line); border-radius: 16px; padding: 14px 18px; margin: 0 0 8px; }
+.toc p { margin: 0 0 6px; font-size: 12px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.6px; }
+.toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 24px; font-size: 14px; }
+.toc li { break-inside: avoid; margin: 2px 0; }
+.toc a { color: var(--text); text-decoration: none; }
+.toc a:hover { color: var(--brand); }
+@media (max-width: 520px) { .toc ol { columns: 1; } }
+
+ul { padding-left: 20px; }
+li { margin: 4px 0; }
+.card { background: var(--brand-soft); border-radius: 16px; padding: 16px 18px; margin: 16px 0; }
+
+.wrap { overflow-x: auto; margin: 10px 0; }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; }
+td:first-child { color: var(--ink); font-weight: 600; }
+
+footer { margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 16px; }
+footer a { color: var(--muted); }
+
+/* Faqja kryesore */
+.hero { text-align: center; padding: 24px 0 8px; }
+.hero img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 10px 30px rgba(47, 91, 234, 0.25); }
+.hero h1 { margin-top: 22px; }
+.links { display: grid; gap: 10px; margin: 28px 0; }
+.links a { display: flex; justify-content: space-between; align-items: center; padding: 16px 18px; background: var(--soft); border-radius: 16px; color: var(--ink); text-decoration: none; font-weight: 600; }
+.links a::after { content: "›"; color: var(--muted); font-size: 22px; line-height: 1; }
